@@ -1,0 +1,59 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Entorno virtual específico de tu proyecto (¡CRÍTICO!)
+Lib/
+Scripts/
+pyvenv.cfg
+Include/
+share/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Archivos de base de datos (si usas SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de log
+*.log
+logs/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Archivos de entorno
+.env
+.secret
+
+# Archivos de Jupyter Notebook
+.ipynb_checkpoints/
+
+# Coverage reports
+.coverage
+htmlcov/
